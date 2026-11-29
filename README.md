@@ -15,7 +15,7 @@
 <h2 align="center">Languages & Technologies</h2>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,html,css&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=cpp,python,html&theme=dark"/>
 </div>
 
 <br>
@@ -42,7 +42,7 @@
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=joseff-24&bg_color=0d1117&color=ffffff&line=aaaaaa&point=ffffff&area=true&area_color=555555&hide_border=true"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=joseff-24&theme=github-dark&radius=10&area=true&hide_border=true"/>
 
 </div>
 
