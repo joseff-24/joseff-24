@@ -38,15 +38,6 @@
 
 ---
 
-<h2 align="center">Contribution Activity</h2>
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=joseff-24&theme=github-dark&radius=10&area=true&hide_border=true"/>
-
-</div>
-
----
 
 <h2 align="center">Current Project</h2>
 
